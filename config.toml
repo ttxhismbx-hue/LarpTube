@@ -3,12 +3,14 @@ parallel-jobs = 1
 
 [YouTube-Morphe]
 app-name = "LarpTube"
-build-mode = "apk"
-apkmirror-dlurl = "https://apkmirror.com"
-uptodown-dlurl = "https://uptodown.com"
-patches-source = "ReVanced/revanced-patches"
-cli-source = "ReVanced/revanced-cli"
+patches-source = "MorpheApp/morphe-patches"
+cli-source = "MorpheApp/morphe-cli"
 rv-brand = "LarpTube"
+build-mode = "apk"
+arch = "all"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.google.android.youtube"
 included-patches = "'Custom branding' 'Change package name' 'GmsCore support' 'Theme'"
 
 [YouTube-Morphe.patches-options]
