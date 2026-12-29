@@ -10,9 +10,5 @@ build-mode = "apk"
 arch = "arm64-v8a"
 uptodown-dlurl = "https://youtube.en.uptodown.com/android"
 apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
-included-patches = "'Custom branding' 'Change package name' 'GmsCore support' 'Theme'"
-
-[YouTube-Morphe.patches-options]
-"Custom branding" = { appName = "LarpTube" }
-"Change package name" = { packageName = "com.larptube.android.youtube" }
-"Theme" = { darkThemeBackgroundColor = "@android:color/black", lightThemeBackgroundColor = "@android:color/white" }
+included-patches = "'GmsCore support'"
+patcher-args = "-e 'Custom branding' -OappName='LarpTube' -e 'Change package name' -OpackageName='com.larptube.android.youtube' -e 'Theme' -OdarkThemeBackgroundColor='@android:color/black' -OlightThemeBackgroundColor='@android:color/white'"
