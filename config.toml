@@ -8,8 +8,8 @@ cli-source = "MorpheApp/morphe-cli"
 rv-brand = "LarpTube"
 build-mode = "apk"
 arch = "arm64-v8a"
-uptodown-dlurl = "https:\u002F\uptodown.com\u002Fandroid"
-apkmirror-dlurl = "https:\u002F\apkmirror.com\u002Fapk\u002Fgoogle-inc\u002Fyoutube"
+uptodown-dlurl = "https://youtube.en.uptodown.com/android"
+apkmirror-dlurl = "https://www.apkmirror.com/apk/google-inc/youtube"
 included-patches = "'Custom branding' 'Change package name' 'GmsCore support' 'Theme'"
 
 [YouTube-Morphe.patches-options]
