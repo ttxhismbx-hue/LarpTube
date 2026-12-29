@@ -9,8 +9,9 @@ uptodown-dlurl = "https://uptodown.com"
 patches-source = "ReVanced/revanced-patches"
 cli-source = "ReVanced/revanced-cli"
 rv-brand = "LarpTube"
-included-patches = "'Custom branding' 'Change package name' 'GmsCore support'"
+included-patches = "'Custom branding' 'Change package name' 'GmsCore support' 'Theme'"
 
 [YouTube-Morphe.patches-options]
 "Custom branding" = { appName = "LarpTube" }
 "Change package name" = { packageName = "com.larptube.android.youtube" }
+"Theme" = { darkThemeBackgroundColor = "@android:color/black", lightThemeBackgroundColor = "@android:color/white" }
